@@ -1,0 +1,22 @@
+.board-page { min-height: 100vh; background: var(--cork); background-image: radial-gradient(rgba(0,0,0,0.06) 1px, transparent 1px); background-size: 14px 14px; padding: 32px 40px; }
+.board-page-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 28px; }
+.board-page-title { font-size: 32px; font-weight: 700; color: var(--paper); text-shadow: 0 2px 3px var(--shadow-strong); }
+.board-back { font-family: 'JetBrains Mono', monospace; font-size: 12px; text-decoration: none; color: var(--ink); background: var(--paper); padding: 8px 12px; border-radius: 4px; box-shadow: 0 2px 4px var(--shadow-soft); }
+.lists-row { display: flex; gap: 20px; overflow-x: auto; padding-bottom: 20px; align-items: flex-start; }
+.list-column { width: 268px; flex-shrink: 0; background: var(--cork-dark); border-radius: 8px; padding: 6px 6px 12px; box-shadow: 0 6px 14px var(--shadow-soft); }
+.list-header { display: flex; align-items: center; justify-content: space-between; padding: 10px 10px 6px; }
+.list-header h3 { font-size: 15px; color: var(--paper); font-weight: 600; }
+.list-count { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: rgba(255,255,255,0.6); background: rgba(0,0,0,0.2); padding: 2px 7px; border-radius: 10px; }
+.card-stack { padding: 4px 6px; min-height: 12px; }
+.task-card { position: relative; background: var(--paper); border-radius: 3px; padding: 12px 12px 10px; margin-bottom: 10px; box-shadow: 0 3px 6px var(--shadow-soft); cursor: grab; transition: box-shadow 0.15s ease, transform 0.15s ease; }
+.task-card:nth-child(odd) { transform: rotate(-0.6deg); }
+.task-card:nth-child(even) { transform: rotate(0.5deg); }
+.task-card:hover { box-shadow: 0 6px 12px var(--shadow-strong); transform: translateY(-1px) rotate(0deg); }
+.task-card-title { font-size: 14px; color: var(--ink); line-height: 1.35; }
+.task-due { font-family: 'JetBrains Mono', monospace; font-size: 11px; margin-top: 6px; color: var(--ink-soft); }
+.task-due.overdue { color: var(--pin-red); font-weight: 600; }
+.task-tags { display: flex; gap: 4px; margin-top: 8px; flex-wrap: wrap; }
+.task-tag { font-family: 'JetBrains Mono', monospace; font-size: 9px; letter-spacing: 0.03em; text-transform: uppercase; color: white; padding: 2px 6px; border-radius: 3px; }
+.add-card-input { width: calc(100% - 12px); margin: 4px 6px 0; padding: 8px 10px; border: none; border-radius: 4px; background: rgba(255,255,255,0.85); font-size: 13px; color: var(--ink); }
+.add-list-column { width: 240px; flex-shrink: 0; }
+.add-list-input { width: 100%; padding: 12px 14px; border: none; border-radius: 8px; background: rgba(251,247,238,0.85); font-size: 14px; color: var(--ink); }
